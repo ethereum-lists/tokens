@@ -1,0 +1,34 @@
+{
+  "symbol": "PUNZI-ONDO",
+  "address": "0xdD45Fad9abD11154EE8595B630b7164084bADA55",
+  "decimals": 18,
+  "name": "PUNZI",
+  "type": "ERC20",
+  "ens_address": "",
+  "website": "https://punzi.xyz/chain/ondo/",
+  "logo": {
+    "src": "",
+    "width": "",
+    "height": "",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "charu.punjani@proton.me",
+    "url": ""
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}

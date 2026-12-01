@@ -1,0 +1,34 @@
+{
+  "symbol": "PUNZI-DEXE",
+  "address": "0x928590e1dDF9495511a97Ec66159696035bADa55",
+  "decimals": 18,
+  "name": "PUNZI",
+  "type": "ERC20",
+  "ens_address": "",
+  "website": "https://punzi.xyz/chain/dexe/",
+  "logo": {
+    "src": "",
+    "width": "",
+    "height": "",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "charu.punjani@proton.me",
+    "url": ""
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}

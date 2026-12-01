@@ -1,0 +1,34 @@
+{
+  "symbol": "PUNZI-GRT",
+  "address": "0x16Ff3E1Bcd11a7C3237d566D41E8f33E2DbaDA55",
+  "decimals": 18,
+  "name": "PUNZI",
+  "type": "ERC20",
+  "ens_address": "",
+  "website": "https://punzi.xyz/chain/grt/",
+  "logo": {
+    "src": "",
+    "width": "",
+    "height": "",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "charu.punjani@proton.me",
+    "url": ""
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}
