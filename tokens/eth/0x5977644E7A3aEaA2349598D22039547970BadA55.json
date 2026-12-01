@@ -1,0 +1,34 @@
+{
+  "symbol": "PUNZI-crvUSD",
+  "address": "0x5977644E7A3aEaA2349598D22039547970BadA55",
+  "decimals": 18,
+  "name": "PUNZI",
+  "type": "ERC20",
+  "ens_address": "",
+  "website": "https://punzi.xyz/chain/crvusd/",
+  "logo": {
+    "src": "",
+    "width": "",
+    "height": "",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "charu.punjani@proton.me",
+    "url": ""
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}

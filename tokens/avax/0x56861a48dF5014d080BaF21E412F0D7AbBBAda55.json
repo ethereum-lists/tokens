@@ -1,0 +1,34 @@
+{
+  "symbol": "PUNZI-AVAX",
+  "address": "0x56861a48dF5014d080BaF21E412F0D7AbBBAda55",
+  "decimals": 18,
+  "name": "PUNZI",
+  "type": "ERC20",
+  "ens_address": "",
+  "website": "https://punzi.xyz/chain/avax/",
+  "logo": {
+    "src": "",
+    "width": "",
+    "height": "",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "charu.punjani@proton.me",
+    "url": ""
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}
