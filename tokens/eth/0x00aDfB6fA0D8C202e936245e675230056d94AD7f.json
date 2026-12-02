@@ -1,0 +1,35 @@
+{
+  "symbol": "FROSTY",
+  "name": "FrostyRips",
+  "type": "ERC20",
+  "address": "0x00aDfB6fA0D8C202e936245e675230056d94AD7f",
+  "ens_address": "",
+  "decimals": 18,
+  "website": "https://frostyrips-presale.web.app",
+  "logo": {
+    "src": "https://frostyrips-presale.web.app/assets/tokens/frosty_coin_128.png",
+    "width": "128",
+    "height": "128",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "",
+    "url": "https://frostrips.web.app"
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "discord": "",
+    "facebook": "",
+    "forum": "",
+    "github": "https://github.com/X3DevBlake/frostyrips-mobile",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}
