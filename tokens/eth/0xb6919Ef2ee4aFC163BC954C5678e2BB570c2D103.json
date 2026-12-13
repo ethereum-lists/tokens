@@ -1,0 +1,22 @@
+{
+  "symbol": "UUSD",
+  "address": "0xb6919Ef2ee4aFC163BC954C5678e2BB570c2D103",
+  "decimals": 18,
+  "name": "Ubiquity Dollar",
+  "type": "ERC20",
+  "website": "https://ubq.fi/",
+  "logo": {
+    "src": "https://raw.githubusercontent.com/ubiquity/ubq.fi/development/static/image/uusd-512x512.png",
+    "width": "512",
+    "height": "512",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "",
+    "url": "https://ubq.fi/"
+  },
+  "social": {
+    "github": "https://github.com/ubiquity/ubiquity-dollar",
+    "twitter": "https://x.com/UbiquityDAO"
+  }
+}
