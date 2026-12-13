@@ -1,0 +1,22 @@
+{
+  "symbol": "UBQ",
+  "address": "0x4e38D89362f7e5db0096CE44ebD021c3962aA9a0",
+  "decimals": 18,
+  "name": "Ubiquity",
+  "type": "ERC20",
+  "website": "https://ubq.fi/",
+  "logo": {
+    "src": "https://raw.githubusercontent.com/ubiquity/ubq.fi/development/static/image/ubq-512x512.png",
+    "width": "512",
+    "height": "512",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "",
+    "url": "https://ubq.fi/"
+  },
+  "social": {
+    "github": "https://github.com/ubiquity/ubiquity-dollar",
+    "twitter": "https://x.com/UbiquityDAO"
+  }
+}
